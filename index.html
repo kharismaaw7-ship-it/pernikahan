@@ -1,0 +1,183 @@
+
+<!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wedding of Kharisma & Anjani</title><style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f8f3eb;
+color:#4a3b2d;
+line-height:1.8;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('foto-cover.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:1.2rem;
+}
+
+.section{
+padding:60px 20px;
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+.title{
+font-size:2rem;
+margin-bottom:20px;
+color:#8b6b3f;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 3px 15px rgba(0,0,0,.1);
+margin:20px 0;
+}
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.box{
+background:#8b6b3f;
+color:white;
+padding:15px;
+border-radius:10px;
+min-width:80px;
+}
+
+footer{
+background:#8b6b3f;
+color:white;
+padding:30px;
+text-align:center;
+}
+</style></head><body><section class="hero">
+<div>
+<p>THE WEDDING OF</p>
+<h1>Kharisma Aji Wardana</h1>
+<h2>&</h2>
+<h1>Anjani Mailiani</h1>
+<p>21 Juli 2026</p>
+</div>
+</section><section class="section">
+<h2 class="title">Assalamu'alaikum Wr. Wb.</h2><div class="card">
+<p>
+Dengan memohon rahmat dan ridho Allah SWT,
+kami bermaksud mengundang Bapak/Ibu/Saudara/i
+untuk hadir dalam acara pernikahan kami.
+</p>
+</div>
+</section><section class="section">
+<h2 class="title">Mempelai</h2><div class="card">
+<h3>Kharisma Aji Wardana</h3>
+<p>Putra dari Bapak Tarji & Ibu Warpiah</p>
+</div><div class="card">
+<h3>Anjani Mailiani</h3>
+<p>Putri dari Bapak Alm. Casipin & Ibu Kusniti</p>
+</div>
+</section><section class="section">
+<h2 class="title">Countdown Menuju Hari Bahagia</h2><div class="countdown">
+<div class="box">
+<h3 id="hari">0</h3>
+<p>Hari</p>
+</div><div class="box">
+<h3 id="jam">0</h3>
+<p>Jam</p>
+</div><div class="box">
+<h3 id="menit">0</h3>
+<p>Menit</p>
+</div><div class="box">
+<h3 id="detik">0</h3>
+<p>Detik</p>
+</div>
+</div>
+</section><section class="section">
+<h2 class="title">Detail Acara</h2><div class="card">
+<h3>Akad Nikah</h3>
+<p>Selasa, 21 Juli 2026</p>
+<p>Pukul 08.00 WIB</p>
+</div><div class="card">
+<h3>Resepsi</h3>
+<p>Selasa, 21 Juli 2026</p>
+<p>Pukul 09.00 WIB</p>
+</div>
+</section><section class="section">
+<h2 class="title">Lokasi</h2><div class="card">
+<p>
+Desa Kersana<br>
+Kecamatan Kersana<br>
+Kabupaten Brebes
+</p><br><a href="#" style="
+background:#8b6b3f;
+color:white;
+padding:12px 20px;
+text-decoration:none;
+border-radius:8px;">
+Lihat Lokasi
+</a>
+
+</div>
+</section><section class="section">
+<h2 class="title">Ucapan & Doa</h2><div class="card">
+<p>
+Merupakan suatu kehormatan dan kebahagiaan bagi kami
+apabila Bapak/Ibu/Saudara/i berkenan hadir serta
+memberikan doa restu kepada kami.
+</p>
+</div>
+</section><footer>
+<h3>Kharisma Aji Wardana & Anjani Mailiani</h3>
+<p>Terima kasih atas doa dan restunya</p>
+</footer><script>
+const targetDate = new Date("Jul 21, 2026 08:00:00").getTime();
+
+setInterval(function(){
+const now = new Date().getTime();
+const distance = targetDate - now;
+
+document.getElementById("hari").innerHTML =
+Math.floor(distance/(1000*60*60*24));
+
+document.getElementById("jam").innerHTML =
+Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+document.getElementById("menit").innerHTML =
+Math.floor((distance%(1000*60*60))/(1000*60));
+
+document.getElementById("detik").innerHTML =
+Math.floor((distance%(1000*60))/1000);
+},1000);
+</script></body>
+</html>
